@@ -1,3 +1,11 @@
+## 6.1.1
+
+Fix ignored `HDPrivateKey.fromSeed` parameter.
+
+## 6.1.0
+
+Remove dependency on pointycastle with internal RIPEMD160 implementation.
+
 ## 6.0.1
 
 Update donation address
